@@ -1,0 +1,17 @@
+node_modules
+.pnpm-store
+.turbo
+.next
+.next-dev
+dist
+.env
+.env.*
+!.env.example
+__pycache__
+.venv
+*.py[cod]
+
+# macOS metadata sidecars created on removable volumes
+._*
+
+.local/
